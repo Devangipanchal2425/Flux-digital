@@ -602,6 +602,13 @@
           <button onclick="filterProjects('bts')" data-filter="bts" class="proj-filter-btn text-left p-5 rounded-2xl border border-white/10 bg-surface/80 hover:border-cyanNeon/40 transition-all">
             <div class="flex items-center justify-between">
               <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Category 03</span>
+              <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-white/10 text-slate-200">06</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mt-2">Behind The Scenes</h3>
+            <p class="text-xs text-slate-400 mt-1">A Closer Look at Creative Workflow.</p>
+          </button>
+        </div>
+
         <!-- Interactive Wireframe-to-Render Pipeline Inspector Banner -->
         <div class="mt-10 glass-card rounded-2xl p-6 sm:p-8 border border-white/10">
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
@@ -662,6 +669,302 @@
             </div>
           </div>
         </div>
+
+        <!-- 24-Project Filterable Grid -->
+        <div id="projects-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12"></div>
+
+        <!-- Projects Bottom Conversion Banner -->
+        <div class="mt-16 glass-card rounded-3xl p-8 sm:p-10 border border-cyanNeon/25 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-cyanNeon">“We don't design visuals, We give them motion”</p>
+            <h3 class="font-syne font-extrabold text-2xl sm:text-3xl text-white mt-1">Have a Product, Brand, or Story to Bring to Life?</h3>
+            <p class="text-slate-400 text-sm mt-1">Let's craft a custom 3D commercial or brand film tailored to your goals.</p>
+          </div>
+          <button onclick="switchView('contact')" class="neon-border-btn text-obsidian font-display font-bold px-7 py-4 rounded-2xl shrink-0">
+            Start Your Project →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: ABOUT VIEW                                        -->
+    <!-- ========================================================= -->
+    <section id="view-about" class="view-section hidden fade-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7">
+            <span class="text-cyanNeon font-display font-semibold text-sm uppercase tracking-widest">About Flux Digital Creator</span>
+            <h1 class="font-syne font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white mt-2 leading-tight">
+              Who We Are
+            </h1>
+            <p class="font-display text-lg sm:text-xl font-semibold text-cyanNeon italic mt-4">
+              “We don't design visuals, We give them motion”
+            </p>
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed mt-6">
+              Flux Digital Creator is a creative studio focused on 3D animation, CGI, and visual storytelling. Based in Ahmedabad, Gujarat, we specialize in turning concepts into realistic, engaging, and high-impact visual experiences for brands, startups, agencies, and educational institutions.
+            </p>
+            <p class="text-slate-400 text-base leading-relaxed mt-4">
+              Whether launching a flagship product, unveiling a bold brand identity, or designing an entire architectural environment, our studio blends artistic direction with disciplined technical craft.
+            </p>
+
+            <!-- Our Purpose Callout Box -->
+            <div class="mt-8 glass-card rounded-2xl p-6 sm:p-8 border-l-4 border-cyanNeon">
+              <span class="text-xs font-bold uppercase tracking-widest text-cyanNeon">Our Purpose</span>
+              <h2 class="font-display font-bold text-2xl text-white mt-1">Empowering Brands Through Motion</h2>
+              <p class="text-slate-300 text-sm sm:text-base mt-2 leading-relaxed">
+                To empower brands and businesses with visually compelling 3D content that captures attention, communicates clearly, and leaves a lasting impression.
+              </p>
+            </div>
+          </div>
+
+          <!-- Studio Visual Stage Card -->
+          <div class="lg:col-span-5">
+            <div class="glass-card rounded-3xl p-8 border border-white/10 relative overflow-hidden">
+              <div class="text-xs font-bold uppercase tracking-widest text-violetNeon mb-4">Production Pipeline</div>
+              <div class="space-y-4">
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <div class="font-display font-bold text-white">01. Concept & Storyboard</div>
+                    <div class="text-xs text-slate-400">Creative direction, moodboards & camera blocking</div>
+                  </div>
+                  <span class="text-cyanNeon font-bold text-sm">Stage 1</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <div class="font-display font-bold text-white">02. 3D Modeling & Rigging</div>
+                    <div class="text-xs text-slate-400">Clean topology, custom shaders & skeletal rigs</div>
+                  </div>
+                  <span class="text-violetNeon font-bold text-sm">Stage 2</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <div class="font-display font-bold text-white">03. Animation & CGI/VFX</div>
+                    <div class="text-xs text-slate-400">Fluid motion, physics simulations & dynamic pacing</div>
+                  </div>
+                  <span class="text-cyanNeon font-bold text-sm">Stage 3</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian/80 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <div class="font-display font-bold text-white">04. Lighting, 4K Render & Grade</div>
+                    <div class="text-xs text-slate-400">Ray-traced cinema lighting & final mastering</div>
+                  </div>
+                  <span class="text-emerald-400 font-bold text-sm">Delivery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Values -->
+        <div class="mt-20">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-violetNeon font-display font-semibold text-sm uppercase tracking-widest">Studio DNA</span>
+            <h2 class="font-syne font-extrabold text-3xl sm:text-4xl text-white mt-2">Our 4 Core Values</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card glass-card-hover rounded-2xl p-6 border-t-2 border-cyanNeon">
+              <div class="w-11 h-11 rounded-xl bg-cyanNeon/15 text-cyanNeon flex items-center justify-center font-syne font-extrabold mb-4">P</div>
+              <h3 class="font-display font-bold text-xl text-white">Precision</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">Attention to every frame, detail, and motion—ensuring photorealistic accuracy and seamless timing.</p>
+            </div>
+
+            <div class="glass-card glass-card-hover rounded-2xl p-6 border-t-2 border-violetNeon">
+              <div class="w-11 h-11 rounded-xl bg-violetNeon/15 text-violetNeon flex items-center justify-center font-syne font-extrabold mb-4">I</div>
+              <h3 class="font-display font-bold text-xl text-white">Innovation</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">Exploring modern 3D techniques, shaders, and creative ideas that set your brand apart.</p>
+            </div>
+
+            <div class="glass-card glass-card-hover rounded-2xl p-6 border-t-2 border-cyanNeon">
+              <div class="w-11 h-11 rounded-xl bg-cyanNeon/15 text-cyanNeon flex items-center justify-center font-syne font-extrabold mb-4">I</div>
+              <h3 class="font-display font-bold text-xl text-white">Integrity</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">Transparent communication, honest timelines, and reliable execution from kickoff to final delivery.</p>
+            </div>
+
+            <div class="glass-card glass-card-hover rounded-2xl p-6 border-t-2 border-violetNeon">
+              <div class="w-11 h-11 rounded-xl bg-violetNeon/15 text-violetNeon flex items-center justify-center font-syne font-extrabold mb-4">C</div>
+              <h3 class="font-display font-bold text-xl text-white">Collaboration</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">Working closely with clients as creative partners to align every visual with business objectives.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 4: CONTACT VIEW                                      -->
+    <!-- ========================================================= -->
+    <section id="view-contact" class="view-section hidden fade-view">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Left Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <span class="text-cyanNeon font-display font-semibold text-sm uppercase tracking-widest">Start A Conversation</span>
+            <h1 class="font-syne font-extrabold text-4xl sm:text-5xl text-white leading-tight">
+              Let's Give Your Brand Motion
+            </h1>
+            <p class="font-display text-base sm:text-lg font-semibold text-cyanNeon italic">
+              “We don't design visuals, We give them motion”
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Ready to elevate your product launch, brand identity, or commercial campaign with high-impact 3D animation? Fill out the inquiry brief or connect directly with our Ahmedabad studio.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="glass-card rounded-2xl p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-xl bg-cyanNeon/15 border border-cyanNeon/30 text-cyanNeon flex items-center justify-center shrink-0">📍</div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-slate-400 font-bold">Studio Location</div>
+                  <div class="font-display font-bold text-white">Ahmedabad, Gujarat, India</div>
+                </div>
+              </div>
+
+              <a href="mailto:fluxdigitalcreator@gmail.com" class="glass-card glass-card-hover rounded-2xl p-5 flex items-center gap-4 block">
+                <div class="w-11 h-11 rounded-xl bg-violetNeon/15 border border-violetNeon/30 text-violetNeon flex items-center justify-center shrink-0">✉️</div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-slate-400 font-bold">Email Studio</div>
+                  <div class="font-display font-bold text-white break-all">fluxdigitalcreator@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="tel:+919624054500" class="glass-card glass-card-hover rounded-2xl p-5 flex items-center gap-4 block">
+                <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 flex items-center justify-center shrink-0">📞</div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-slate-400 font-bold">Direct Phone / WhatsApp</div>
+                  <div class="font-display font-bold text-white">+91 9624054500</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Project Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="glass-card rounded-3xl p-6 sm:p-10 border border-white/15">
+              <h2 class="font-syne font-extrabold text-2xl sm:text-3xl text-white mb-2">Project Inquiry Form</h2>
+              <p class="text-slate-400 text-sm mb-6">Fields marked with * are required. We respond within 24 hours with a tailored roadmap.</p>
+
+              <form id="project-inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="firstName" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">First Name *</label>
+                    <input id="firstName" type="text" required placeholder="e.g. Aarav Patel" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyanNeon" />
+                  </div>
+                  <div>
+                    <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Company Name *</label>
+                    <input id="companyName" type="text" required placeholder="e.g. Apex Brands Pvt Ltd" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyanNeon" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Email *</label>
+                    <input id="email" type="email" required placeholder="you@company.com" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyanNeon" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Phone *</label>
+                    <input id="phone" type="tel" required placeholder="+91 98765 43210" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyanNeon" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="projectType" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Project Type *</label>
+                  <select id="projectType" required class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-cyanNeon">
+                    <option value="3D Modeling">3D Modeling</option>
+                    <option value="3D Animation">3D Animation</option>
+                    <option value="Character Rigging & Animation">Character Rigging & Animation</option>
+                    <option value="Lighting & Rendering">Lighting & Rendering</option>
+                    <option value="3D Logo Animation">3D Logo Animation</option>
+                    <option value="CGI & VFX">CGI & VFX</option>
+                    <option value="Product Visualization">Product Visualization</option>
+                    <option value="Environment & Scene Design">Environment & Scene Design</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Message / Project Brief</label>
+                  <textarea id="message" rows="4" placeholder="Tell us about your product, target duration, reference style, or launch timeline..." class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyanNeon"></textarea>
+                </div>
+
+                <button type="submit" class="w-full neon-border-btn text-obsidian font-display font-bold text-base py-4 rounded-2xl flex items-center justify-center gap-2">
+                  <span>Enquiry Now</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </button>
+              </form>
+
+              <!-- Interactive Confirmation & Instant WhatsApp/Email Dispatch -->
+              <div id="inquiry-confirmation" class="hidden mt-6 p-6 rounded-2xl bg-emerald-500/10 border border-emerald-400/40">
+                <div class="font-display font-bold text-lg text-emerald-300">✓ Project Brief Prepared Successfully!</div>
+                <p id="confirmation-summary" class="text-sm text-slate-200 mt-1.5 leading-relaxed"></p>
+                <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                  <a id="whatsapp-direct-link" href="https://wa.me/919624054500" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian font-display font-bold text-sm text-center transition-colors">
+                    Send Instantly on WhatsApp →
+                  </a>
+                  <a id="email-direct-link" href="mailto:fluxdigitalcreator@gmail.com" class="px-5 py-3 rounded-xl bg-surface border border-white/20 hover:border-cyanNeon text-white font-display font-bold text-sm text-center transition-colors">
+                    Send via Email App →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 border-t border-white/10 bg-surface/60 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 space-y-4">
+          <div class="font-syne font-extrabold text-xl text-white">
+            FLUX <span class="text-cyanNeon">DIGITAL</span> CREATOR
+          </div>
+          <p class="font-display text-sm font-semibold text-cyanNeon italic">
+            “We don't design visuals, We give them motion”
+          </p>
+          <p class="text-slate-400 text-sm max-w-sm leading-relaxed">
+            3D Animation & Visual Design Studio crafting high-converting product visualizations, 3D logo reveals, and commercial CGI in Ahmedabad, Gujarat, India.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <div class="text-xs font-bold uppercase tracking-widest text-white mb-3">Quick Navigation</div>
+          <button onclick="switchView('home')" class="block text-sm text-slate-400 hover:text-cyanNeon transition-colors">Home</button>
+          <button onclick="switchView('projects')" class="block text-sm text-slate-400 hover:text-cyanNeon transition-colors">Projects (24 Works)</button>
+          <button onclick="switchView('about')" class="block text-sm text-slate-400 hover:text-cyanNeon transition-colors">About Studio</button>
+          <button onclick="switchView('contact')" class="block text-sm text-slate-400 hover:text-cyanNeon transition-colors">Contact & Quote</button>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5">
+          <div class="text-xs font-bold uppercase tracking-widest text-white mb-3">Connect With Studio</div>
+          <p class="text-sm text-slate-400">Ahmedabad, Gujarat, India</p>
+          <p class="text-sm text-slate-300">fluxdigitalcreator@gmail.com</p>
+          <p class="text-sm text-slate-300">+91 9624054500</p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyanNeon hover:text-obsidian text-xs font-bold text-slate-200 transition-all">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyanNeon hover:text-obsidian text-xs font-bold text-slate-200 transition-all">Facebook</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyanNeon hover:text-obsidian text-xs font-bold text-slate-200 transition-all">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <span>© 2026 Flux Digital Creator. All Rights Reserved.</span>
+        <span>3D Animation • CGI & VFX • Product Visualization • Ahmedabad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP QUICK-CHAT BUTTON -->
+  <a href="https://wa.me/919624054500?text=Hi%20Flux%20Digital%20Creator!%20I%20would%20like%20to%20discuss%20a%203D%20animation%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian font-display font-bold text-sm shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105">
+    <span class="w-2.5 h-2.5 rounded-full bg-obsidian animate-ping"></span>
+    <span>WhatsApp Us</span>
+  </a>
+
   <!-- PROJECT LIGHTBOX / INTERACTIVE LIVE 3D PREVIEW MODAL -->
   <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/90 backdrop-blur-xl">
     <div class="glass-card max-w-3xl w-full rounded-3xl overflow-hidden border border-cyanNeon/40 shadow-2xl">
@@ -1310,71 +1613,164 @@
 
       renderFrame();
     }
-    ];
 
     // =========================================================================
-    // 2. DATA: 24 CURATED 3D SHOWCASE PROJECTS (16 FOR HOME + ALL 24 FOR PROJECTS)
+    // 4. RENDER SERVICES, HOME 16-CARD GRID & PROJECTS 24-CARD GALLERY
     // =========================================================================
-    const PROJECTS_DATA = [
-      { id: 1, title: "Cybernetic Chronos Watch", category: "cinematic", label: "Cinematic Project", service: "Product Visualization", palette: ["#00F0FF", "#0A1128", "#7B2CBF"], desc: "Macro 3D mechanical tourbillon commercial with ray-traced sapphire glass caustics and volumetric rim lighting." },
-      { id: 2, title: "Nepra Tech Brand Reveal", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#00F0FF", "#071E3D", "#278EA5"], desc: "Metallic liquid-chrome emblem assembly with particle energy trails crafted for corporate keynote openers." },
-      { id: 3, title: "Aether Hypercar Wind Tunnel", category: "cinematic", label: "Cinematic Project", service: "CGI & VFX", palette: ["#9D4EDD", "#10002B", "#00F0FF"], desc: "Aerodynamic smoke simulation and photorealistic carbon-fiber shader showcase in a dark studio tunnel." },
-      { id: 4, title: "Projectpedia Kinetic Identity", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#7B2CBF", "#0F0C29", "#00F0FF"], desc: "Modular geometric prism transformation revealing the Projectpedia brand mark with synchronized sound cues." },
-      { id: 5, title: "Ganpat University Campus Flythrough", category: "cinematic", label: "Cinematic Project", service: "Environment & Scene Design", palette: ["#10B981", "#061A23", "#00F0FF"], desc: "Architectural 3D environment visualization featuring dynamic golden-hour lighting and camera sweeps." },
-      { id: 6, title: "Quad Topology Sculpt Breakdown", category: "bts", label: "Behind The Scenes", service: "3D Modeling", palette: ["#00F0FF", "#0B0F19", "#64748B"], desc: "Wireframe-to-clay progression demonstrating sub-division ready topology and UV unwrapping precision." },
-      { id: 7, title: "Neon Samurai Rig & Motion", category: "cinematic", label: "Cinematic Project", service: "Character Rigging & Animation", palette: ["#F43F5E", "#12071F", "#9D4EDD"], desc: "Custom IK/FK bipedal character rig with cloth simulation and stylized cyber-katana combat choreography." },
-      { id: 8, title: "Lumina Fragrance Commercial", category: "cinematic", label: "Cinematic Project", service: "Product Visualization", palette: ["#38BDF8", "#090D16", "#818CF8"], desc: "Refractive crystal bottle floating amidst suspended water droplets and soft studio bounce cards." },
-      { id: 9, title: "Flux Studio Monolith Intro", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#00F0FF", "#07080D", "#9D4EDD"], desc: "Obsidian monolith fracture revealing glowing cyan neon core typography." },
-      { id: 10, title: "Pyro & Fluid Simulation Pass", category: "bts", label: "Behind The Scenes", service: "CGI & VFX", palette: ["#F59E0B", "#140A06", "#EF4444"], desc: "Voxel density & temperature shader breakdown behind our high-impact commercial VFX sequences." },
-      { id: 11, title: "Quantum Audio Headphones", category: "cinematic", label: "Cinematic Project", service: "Product Visualization", palette: ["#9D4EDD", "#0A0B14", "#00F0FF"], desc: "Exploded-view 3D engineering animation highlighting acoustic drivers and memory-foam textures." },
-      { id: 12, title: "Vortex Gaming Esports Bumper", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#00F0FF", "#1E1B4B", "#EC4899"], desc: "High-energy 60fps 3D metallic shield reveal built for tournament broadcast transitions." },
-      { id: 13, title: "Navratri Grand Stage 3D Visuals", category: "cinematic", label: "Cinematic Project", service: "Environment & Scene Design", palette: ["#F97316", "#1A091D", "#9D4EDD"], desc: "Large-scale cultural festival LED backdrop and volumetric light-show pre-visualization." },
-      { id: 14, title: "Studio Lighting HDRI Rig", category: "bts", label: "Behind The Scenes", service: "Lighting & Rendering", palette: ["#00F0FF", "#0D1321", "#38BDF8"], desc: "Multi-pass AOV compositing comparison: Diffuse, Specular, Subsurface Scattering, and Z-Depth." },
-      { id: 15, title: "Solaris EV Concept Teaser", category: "cinematic", label: "Cinematic Project", service: "3D Animation", palette: ["#22D3EE", "#08121E", "#7B2CBF"], desc: "Cinematic dusk canyon drive sequence with procedural dust trails and headlamp volumetrics." },
-      { id: 16, title: "Apex FinTech Glass Logo", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#818CF8", "#090D1A", "#00F0FF"], desc: "Sleek frosted-glass and brushed-titanium 3D logo animation for digital banking campaigns." },
-      { id: 17, title: "Orbital Satellite Deployment", category: "cinematic", label: "Cinematic Project", service: "3D Animation", palette: ["#00F0FF", "#040711", "#6366F1"], desc: "Hard-surface aerospace modeling and solar-array unfolding sequence in low-Earth orbit." },
-      { id: 18, title: "Zenith Sneaker 3D Ad", category: "cinematic", label: "Cinematic Project", service: "Product Visualization", palette: ["#EC4899", "#13081C", "#00F0FF"], desc: "Dynamic zero-gravity footwear commercial featuring woven fabric micro-displacement." },
-      { id: 19, title: "Crimson Crown Brand Outro", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#F43F5E", "#14070E", "#9D4EDD"], desc: "Sculpted gold & obsidian emblem reveal designed for luxury real-estate branding." },
-      { id: 20, title: "Nova Cloud 3D Emblem", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#38BDF8", "#071324", "#00F0FF"], desc: "Soft-body physics morphing spheres converging into a crisp 3D SaaS brand identity." },
-      { id: 21, title: "Titan Robotics Reveal", category: "logo", label: "Logo Reveal Videos", service: "3D Logo Animation", palette: ["#10B981", "#071714", "#00F0FF"], desc: "Mechanical shutter iris opening to unveil an industrial automation insignia." },
-      { id: 22, title: "Facial Blendshape Rigging", category: "bts", label: "Behind The Scenes", service: "Character Rigging & Animation", palette: ["#9D4EDD", "#0E0A1A", "#00F0FF"], desc: "52-pose facial expression controller setup enabling nuanced dialogue performance." },
-      { id: 23, title: "Camera Crane & Graph Editor", category: "bts", label: "Behind The Scenes", service: "3D Animation", palette: ["#00F0FF", "#080D17", "#94A3B8"], desc: "Bezier curve velocity smoothing and virtual cinema lens focal-length choreography." },
-      { id: 24, title: "Procedural Shader Node Tree", category: "bts", label: "Behind The Scenes", service: "Lighting & Rendering", palette: ["#7B2CBF", "#0B0914", "#22D3EE"], desc: "100% procedural weathered metal, edge-wear, and anisotropic brushed steel material graph." }
-    ];
+    function renderServices() {
+      const container = document.getElementById("services-grid");
+      if (!container) return;
+      container.innerHTML = SERVICES_DATA.map((srv) => {
+        const badgeColor = srv.accent === "cyanNeon" ? "text-cyanNeon bg-cyanNeon/10 border-cyanNeon/30" : "text-violetNeon bg-violetNeon/10 border-violetNeon/30";
+        return `
+          <div class="glass-card glass-card-hover rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl border ${badgeColor} flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  ${srv.icon}
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">${srv.title}</h3>
+              <p class="text-slate-400 text-sm mt-2.5 leading-relaxed">${srv.desc}</p>
+            </div>
+            <button onclick="enquireService('${srv.title}')" class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-display font-bold uppercase tracking-wider text-cyanNeon hover:text-white transition-colors group">
+              <span>Enquire This Service</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderHomeFeatured() {
+      const container = document.getElementById("home-featured-grid");
+      if (!container) return;
+      const first16 = PROJECTS_DATA.slice(0, 16);
+      container.innerHTML = first16.map((proj, idx) => `
+        <div onclick="openProjectModal(${proj.id})" class="group cursor-pointer glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-44 overflow-hidden bg-obsidian">
+            ${generateProjectArtSVG(proj, idx)}
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent opacity-80"></div>
+            <span class="absolute top-3 left-3 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-white/15 text-cyanNeon">
+              ${proj.service}
+            </span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-base text-white group-hover:text-cyanNeon transition-colors">${proj.title}</h3>
+              <p class="text-xs text-slate-400 mt-1 line-clamp-2">${proj.desc}</p>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between text-[11px] font-semibold text-slate-300">
+              <span>${proj.label}</span>
+              <span class="text-cyanNeon">Inspect ↗</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderProjectsGallery(filter = "all") {
+      const container = document.getElementById("projects-gallery-grid");
+      if (!container) return;
+      const filtered = filter === "all" ? PROJECTS_DATA : PROJECTS_DATA.filter((p) => p.category === filter);
+
+      container.innerHTML = filtered.map((proj, idx) => `
+        <div onclick="openProjectModal(${proj.id})" class="group cursor-pointer glass-card glass-card-hover rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-obsidian">
+            ${generateProjectArtSVG(proj, idx)}
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent opacity-80"></div>
+            <div class="absolute top-3 left-3 flex items-center gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-obsidian/85 backdrop-blur-md border border-cyanNeon/30 text-cyanNeon">
+                ${proj.label}
+              </span>
+            </div>
+            <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-cyanNeon text-obsidian flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+              ▶
+            </div>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-semibold text-violetNeon">${proj.service}</div>
+              <h3 class="font-display font-bold text-lg text-white mt-1 group-hover:text-cyanNeon transition-colors">${proj.title}</h3>
+              <p class="text-sm text-slate-400 mt-2 leading-relaxed">${proj.desc}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-display font-bold text-white">
+              <span class="text-emerald-300">${proj.impact}</span>
+              <span class="text-cyanNeon">Open Preview →</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
 
     // =========================================================================
-    // 3. PROCEDURAL 3D-STYLE SVG ARTWORK GENERATOR FOR CARDS
+    // 5. NAVIGATION, FILTERS, MODAL & ESTIMATOR INTERACTIVITY
     // =========================================================================
-    function generateProjectArtSVG(project, index) {
-      const [c1, c2, c3] = project.palette;
-      const variant = index % 4;
-      let geometry = "";
-
-      if (variant === 0) {
-        geometry = `
-          <circle cx="240" cy="135" r="78" fill="url(#g_${project.id})" opacity="0.9"/>
-          <ellipse cx="240" cy="135" rx="145" ry="34" transform="rotate(-18 240 135)" stroke="${c1}" stroke-width="2.5" fill="none"/>
-          <ellipse cx="240" cy="135" rx="145" ry="34" transform="rotate(24 240 135)" stroke="${c3}" stroke-width="1.5" stroke-dasharray="6 6" fill="none"/>
-        `;
-      } else if (variant === 1) {
-        geometry = `
-          <polygon points="240,42 330,95 330,185 240,235 150,185 150,95" fill="url(#g_${project.id})" stroke="${c1}" stroke-width="2"/>
-          <polyline points="150,95 240,145 330,95" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5" fill="none"/>
-          <line x1="240" y1="145" x2="240" y2="235" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>
-        `;
-      } else if (variant === 2) {
-        geometry = `
-          <rect x="155" y="65" width="170" height="140" rx="28" transform="rotate(-12 240 135)" fill="url(#g_${project.id})" stroke="${c1}" stroke-width="2"/>
-          <circle cx="240" cy="135" r="42" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2" fill="none"/>
-          <circle cx="240" cy="135" r="14" fill="${c1}"/>
-        `;
-      } else {
-        geometry = `
-          <path d="M110 190 Q240 35 370 190" stroke="${c1}" stroke-width="3" fill="none"/>
-          <path d="M140 205 Q240 75 340 205" stroke="${c3}" stroke-width="2" fill="none"/>
-          <circle cx="240" cy="120" r="54" fill="url(#g_${project.id})"/>
-        `;
+    function switchView(viewName) {
+      document.querySelectorAll(".view-section").forEach((sec) => sec.classList.add("hidden"));
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) {
+        target.classList.remove("hidden");
+        target.classList.remove("fade-view");
+        void target.offsetWidth; // trigger reflow for smooth animation
+        target.classList.add("fade-view");
       }
+
+      if (viewName === "projects") {
+        renderProjectsGallery("all");
+      }
+
+      // Update Desktop Nav Pills
+      document.querySelectorAll(".nav-pill").forEach((btn) => {
+        if (btn.dataset.nav === viewName) {
+          btn.classList.add("text-white", "bg-white/10");
+          btn.classList.remove("text-slate-300");
+        } else {
+          btn.classList.remove("text-white", "bg-white/10");
+          btn.classList.add("text-slate-300");
+        }
+      });
+
+      // Update Mobile Nav Pills
+      document.querySelectorAll("[data-nav-mobile]").forEach((btn) => {
+        if (btn.dataset.navMobile === viewName) {
+          btn.classList.add("text-white", "bg-white/10");
+          btn.classList.remove("text-slate-300");
+        } else {
+          btn.classList.remove("text-white", "bg-white/10");
+          btn.classList.add("text-slate-300");
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById("mobileMenu");
+      if (menu) menu.classList.toggle("hidden");
+    }
+
+    function filterProjects(category) {
+      renderProjectsGallery(category);
+      document.querySelectorAll(".proj-filter-btn").forEach((btn) => {
+        if (btn.dataset.filter === category) {
+          btn.classList.add("border-cyanNeon", "bg-cyanNeon/10");
+          btn.classList.remove("border-white/10", "bg-surface/80");
+        } else {
+          btn.classList.remove("border-cyanNeon", "bg-cyanNeon/10");
+          btn.classList.add("border-white/10", "bg-surface/80");
+        }
+      });
+    }
+
+    function updatePipelineSlider(val) {
+      const clipLayer = document.getElementById("wireframe-clip-layer");
+      const percentLabel = document.getElementById("pipeline-percent");
+      if (!clipLayer || !percentLabel) return;
+      const wireframeWidth = 100 - Number(val);
+      clipLayer.style.width = `${wireframeWidth}%`;
+      percentLabel.textContent = `${val}% Final Commercial`;
+    }
 
       return `
         <svg class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
